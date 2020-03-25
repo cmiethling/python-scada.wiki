@@ -1,2 +1,2 @@
 Welcome to the python-scada wiki!
-[Architecture Diagram](files/architectur2e.pdf "Architecture Diagram")
+[Architecture Diagram](files/architecture.pdf "Architecture Diagram")
