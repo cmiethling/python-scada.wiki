@@ -1,2 +1,2 @@
 Welcome to the python-scada wiki!
-[Architecture Diagram](files/architecture.pdf "Architecture Diagram")
+[Architecture Diagram](E:\workspace\java\git\python-scada\files\architecture.pdf "Architecture Diagram")
